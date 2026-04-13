@@ -1,16 +1,29 @@
-# React + Vite
+# 📊 Contador React Simples
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Uma aplicação básica em React que demonstra o uso do hook `useState` para criar um contador interativo. O projeto serve como exemplo prático de gerenciamento de estado, componentização e boas práticas de atualização de estado em React.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [React](https://react.dev/) (18+)
+- JavaScript (ES6+)
+- [Vite](https://vitejs.dev/) ou [Create React App](https://create-react-app.dev/) *(ajuste conforme seu bundler)*
 
-## React Compiler
+## 📁 Estrutura do Projeto
+src/
+├── App.js # Componente raiz que renderiza o Contador
+└── Contador.js # Componente com a lógica e interface do contador
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## ⚡ Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Exibição dinâmica e reativa do valor do contador
+- Botão para incrementar o valor
+- Uso do padrão de atualização funcional do `useState` (`setCount(prev => prev + 1)`) para garantir segurança em atualizações assíncronas
+- Componentização simples e desacoplada
+
+## 🛠️ Como Executar
+
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/[seu-usuario]/[nome-do-repo].git
+   cd [nome-do-repo]
